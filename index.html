@@ -1,263 +1,214 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>New Cars - DriveZone Motors</title>
-
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background-color: #f4f4f4;
-            color: #222;
-        }
-
-        header {
-            background-color: #14213d;
-            color: white;
-            padding: 20px;
-            text-align: center;
-        }
-
-        nav {
-            background-color: #fca311;
-            padding: 15px;
-            text-align: center;
-        }
-
-        nav a {
-            margin: 10px;
-            color: #14213d;
-            text-decoration: none;
-            font-weight: bold;
-            display: inline-block;
-        }
-
-        nav a:hover {
-            text-decoration: underline;
-        }
-
-        .hero {
-            background-color: #e5eaf2;
-            padding: 35px 20px;
-            text-align: center;
-        }
-
-        .hero h2 {
-            color: #14213d;
-        }
-
-        .car-container {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 20px;
-            padding: 20px;
-        }
-
-        .car-card {
-            background-color: white;
-            width: 300px;
-            padding: 20px;
-            text-align: center;
-            border-radius: 8px;
-            box-shadow: 0 2px 6px #cccccc;
-        }
-
-        .car-card img {
-            width: 100%;
-            height: 190px;
-            object-fit: cover;
-            border-radius: 6px;
-        }
-
-        .car-card h3 {
-            color: #14213d;
-        }
-
-        .price {
-            color: #14213d;
-            font-size: 21px;
-            font-weight: bold;
-        }
-
-        .button {
-            display: inline-block;
-            background-color: #fca311;
-            color: black;
-            padding: 12px 20px;
-            margin-top: 10px;
-            text-decoration: none;
-            border-radius: 4px;
-            font-weight: bold;
-        }
-
-        .button:hover {
-            background-color: #e89400;
-        }
-
-        .section-title {
-            text-align: center;
-            color: #14213d;
-        }
-
-        .contact-section {
-            background-color: #e5eaf2;
-            text-align: center;
-            padding: 25px;
-        }
-
-        footer {
-            background-color: #14213d;
-            color: white;
-            text-align: center;
-            padding: 15px;
-        }
-
-        @media (max-width: 600px) {
-            nav a {
-                margin: 7px;
-            }
-
-            .car-container {
-                padding: 15px;
-            }
-
-            .car-card {
-                width: 100%;
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>New Cars - DriveZone Motors</title>
+<style>
+    *{
+        box-sizing:border-box
+    }
+    body{
+        margin:0;
+        font-family:Arial,sans-serif;
+        background:#f4f4f4;
+        color:#222;
+        line-height:1.6
+    }
+    header,footer{
+        background:#14213d;
+        color:white;
+        text-align:center;
+        padding:20px
+    }
+    header h1{
+        margin:0
+    }
+    nav{
+        background:#fca311;
+        padding:15px;
+        text-align:center
+    }
+    nav a{
+        display:inline-block;
+        margin:5px 12px;
+        color:#14213d;
+        text-decoration:none;
+        font-weight:bold
+    }
+    nav a:hover{
+        text-decoration:underline
+    }
+    .hero{
+        background:#e5eaf2;
+        text-align:center;
+        padding:35px 20px
+    }
+    h2{
+        color:#14213d;
+        text-align:center
+    }
+    .container{
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:25px;
+        padding:20px
+    }
+    .card{
+        background:white;
+        width:320px;
+        padding:20px;
+        text-align:center;
+        border-radius:8px;
+        box-shadow:0 2px 6px #ccc
+    }
+    .card img{
+        width:100%;
+        height:190px;
+        object-fit:cover;
+        border-radius:6px
+    }
+    .price{
+        font-size:21px;
+        font-weight:bold;
+        color:#14213d
+    }
+    .button{
+        display:inline-block;
+        background:#fca311;
+        color:#14213d;
+        padding:12px 20px;
+        text-decoration:none;
+        border-radius:5px;
+        font-weight:bold;
+        margin-top:10px
+    }
+    .button:hover{
+        background:#e89400
+    }
+</style>
 </head>
-
 <body>
 
-    <header>
-        <h1>DriveZone Motors</h1>
-        <p>Make Your Dream Car a Reality</p>
-    </header>
+<header>
+<h1>DriveZone Motors</h1>
+<p>Make Your Dream Car a Reality</p>
+</header>
 
-    <nav>
-        <a href="index.html">New Cars</a>
-        <a href="preowned.html">Pre-Owned</a>
-        <a href="financing.html">Financing</a>
-        <a href="service.html">Service & Parts</a>
-        <a href="contactus.html">Contact Us</a>
-    </nav>
+<nav>
+<a href="newcars.html">New Cars</a>
+<a href="preowned.html">Pre-Owned</a>
+<a href="financing.html">Financing</a>
+<a href="service.html">Service & Parts</a>
+<a href="contactus.html">Contact Us</a>
+</nav>
 
-    <div class="hero">
-        <h2>Explore Our New Cars</h2>
-        <p>Discover the latest cars with modern features, stylish designs, and advanced technology.</p>
-        <p>Find a car that matches your lifestyle and budget.</p>
-        <a href="contactus.html" class="button">Enquire Now</a>
-    </div>
+<div class="hero">
+<h2>Explore Our New Cars</h2>
+<p>Discover the latest cars with modern designs, advanced features and impressive performance.</p>
+</div>
 
-    <h2 class="section-title">Our New Car Collection</h2>
+<h2>Our New Car Collection</h2>
 
-    <div class="car-container">
+<div class="container">
 
-        <div class="car-card">
-            <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=700&q=80" alt="Modern sports sedan">
-            <h3>Premium Sedan</h3>
-            <p class="price">₹15,00,000</p>
-            <p>A stylish sedan offering comfort, modern technology, and a smooth driving experience.</p>
-            <p><b>Fuel:</b> Petrol | <b>Transmission:</b> Automatic</p>
-            <a href="contactus.html" class="button">Enquire Now</a>
-        </div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=800&q=80" alt="Premium Sedan">
+<h3>Premium Sedan</h3>
+<p class="price">₹15,00,000</p>
+<p>2026 Model | Automatic | Petrol</p>
+<p>A stylish sedan offering comfort and a smooth driving experience.</p>
+<a href="car-enquiry.html?type=New%20Car&car=Premium%20Sedan" class="button">Enquire Now</a>
+</div>
 
-        <div class="car-card">
-            <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=700&q=80" alt="Modern SUV">
-            <h3>Modern SUV</h3>
-            <p class="price">₹20,00,000</p>
-            <p>A spacious SUV designed for family journeys, road trips, and everyday driving.</p>
-            <p><b>Fuel:</b> Diesel | <b>Transmission:</b> Automatic</p>
-            <a href="contactus.html" class="button">Enquire Now</a>
-        </div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=800&q=80" alt="Modern SUV">
+<h3>Modern SUV</h3>
+<p class="price">₹20,00,000</p>
+<p>2026 Model | Automatic | Diesel</p>
+<p>A spacious SUV designed for family trips and comfortable travel.</p>
+<a href="car-enquiry.html?type=New%20Car&car=Modern%20SUV" class="button">Enquire Now</a>
+</div>
 
-        <div class="car-card">
-            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=700&q=80" alt="Luxury sports coupe">
-            <h3>Luxury Sports Coupe</h3>
-            <p class="price">₹28,50,000</p>
-            <p>A sporty design combined with powerful performance and a premium interior.</p>
-            <p><b>Fuel:</b> Petrol | <b>Transmission:</b> Automatic</p>
-            <a href="contactus.html" class="button">Enquire Now</a>
-        </div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=800&q=80" alt="Sports Coupe">
+<h3>Sports Coupe</h3>
+<p class="price">₹28,50,000</p>
+<p>2026 Model | Automatic | Petrol</p>
+<p>A sporty design with impressive performance.</p>
+<a href="car-enquiry.html?type=New%20Car&car=Sports%20Coupe" class="button">Enquire Now</a>
+</div>
 
-        <div class="car-card">
-            <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=700&q=80" alt="Red performance car">
-            <h3>Performance Car</h3>
-            <p class="price">₹35,00,000</p>
-            <p>A bold-looking car for drivers who enjoy performance, style, and responsive handling.</p>
-            <p><b>Fuel:</b> Petrol | <b>Transmission:</b> Automatic</p>
-            <a href="contactus.html" class="button">Enquire Now</a>
-        </div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80" alt="Luxury Sports Car">
+<h3>Luxury Sports Car</h3>
+<p class="price">₹35,00,000</p>
+<p>2026 Model | Automatic | Petrol</p>
+<p>A premium performance car with a bold appearance.</p>
+<a href="car-enquiry.html?type=New%20Car&car=Luxury%20Sports%20Car" class="button">Enquire Now</a>
+</div>
 
-        <div class="car-card">
-            <img src="https://images.unsplash.com/photo-1550355291-bbee04a92027?auto=format&fit=crop&w=700&q=80" alt="Elegant family sedan">
-            <h3>Family Sedan</h3>
-            <p class="price">₹9,50,000</p>
-            <p>A practical and comfortable option for daily commutes and family travel.</p>
-            <p><b>Fuel:</b> Petrol | <b>Transmission:</b> Manual</p>
-            <a href="contactus.html" class="button">Enquire Now</a>
-        </div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=800&q=80" alt="Family Sedan">
+<h3>Family Sedan</h3>
+<p class="price">₹9,50,000</p>
+<p>2026 Model | Manual | Petrol</p>
+<p>A practical car for daily commuting and family journeys.</p>
+<a href="car-enquiry.html?type=New%20Car&car=Family%20Sedan" class="button">Enquire Now</a>
+</div>
 
-        <div class="car-card">
-            <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=700&q=80" alt="Premium family SUV">
-            <h3>Premium Family SUV</h3>
-            <p class="price">₹24,00,000</p>
-            <p>A spacious vehicle with a commanding driving position and room for family adventures.</p>
-            <p><b>Fuel:</b> Diesel | <b>Transmission:</b> Automatic</p>
-            <a href="contactus.html" class="button">Enquire Now</a>
-        </div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=800&q=80" alt="Premium Family SUV">
+<h3>Premium Family SUV</h3>
+<p class="price">₹24,00,000</p>
+<p>2026 Model | Automatic | Diesel</p>
+<p>Enjoy generous cabin space and versatile performance.</p>
+<a href="car-enquiry.html?type=New%20Car&car=Premium%20Family%20SUV" class="button">Enquire Now</a>
+</div>
 
-        <div class="car-card">
-            <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=700&q=80" alt="Compact city car">
-            <h3>City Hatchback</h3>
-            <p class="price">₹6,50,000</p>
-            <p>A compact car suited to city driving, daily errands, and easy parking.</p>
-            <p><b>Fuel:</b> Petrol | <b>Transmission:</b> Manual</p>
-            <a href="contactus.html" class="button">Enquire Now</a>
-        </div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=800&q=80" alt="City Hatchback">
+<h3>City Hatchback</h3>
+<p class="price">₹6,50,000</p>
+<p>2026 Model | Manual | Petrol</p>
+<p>A compact choice for everyday city driving.</p>
+<a href="car-enquiry.html?type=New%20Car&car=City%20Hatchback" class="button">Enquire Now</a>
+</div>
 
-        <div class="car-card">
-            <img src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=700&q=80" alt="Electric vehicle">
-            <h3>Electric Car</h3>
-            <p class="price">₹18,00,000</p>
-            <p>A modern electric vehicle designed for quiet driving and reduced tailpipe emissions.</p>
-            <p><b>Fuel:</b> Electric | <b>Transmission:</b> Automatic</p>
-            <a href="contactus.html" class="button">Enquire Now</a>
-        </div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=800&q=80" alt="Electric Car">
+<h3>Electric Car</h3>
+<p class="price">₹18,00,000</p>
+<p>2026 Model | Automatic | Electric</p>
+<p>A modern electric vehicle designed for efficient travel.</p>
+<a href="car-enquiry.html?type=New%20Car&car=Electric%20Car" class="button">Enquire Now</a>
+</div>
 
-        <div class="car-card">
-            <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=700&q=80" alt="Executive luxury sedan">
-            <h3>Executive Sedan</h3>
-            <p class="price">₹22,00,000</p>
-            <p>A premium sedan featuring refined styling and a comfortable cabin for longer journeys.</p>
-            <p><b>Fuel:</b> Petrol | <b>Transmission:</b> Automatic</p>
-            <a href="contactus.html" class="button">Enquire Now</a>
-        </div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=800&q=80" alt="Executive Sedan">
+<h3>Executive Sedan</h3>
+<p class="price">₹22,00,000</p>
+<p>2026 Model | Automatic | Diesel</p>
+<p>A refined sedan with a premium look and comfortable interior.</p>
+<a href="car-enquiry.html?type=New%20Car&car=Executive%20Sedan" class="button">Enquire Now</a>
+</div>
 
-        <div class="car-card">
-            <img src="https://images.unsplash.com/photo-1502161254066-6c74afbf07aa?auto=format&fit=crop&w=700&q=80" alt="Sporty coupe">
-            <h3>Sporty Coupe</h3>
-            <p class="price">₹32,00,000</p>
-            <p>A sleek coupe with a distinctive design for those looking for a sporty driving experience.</p>
-            <p><b>Fuel:</b> Petrol | <b>Transmission:</b> Automatic</p>
-            <a href="contactus.html" class="button">Enquire Now</a>
-        </div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=800&q=80" alt="Performance Coupe">
+<h3>Performance Coupe</h3>
+<p class="price">₹32,00,000</p>
+<p>2026 Model | Automatic | Petrol</p>
+<p>A bold coupe for drivers who enjoy sporty styling.</p>
+<a href="car-enquiry.html?type=New%20Car&car=Performance%20Coupe" class="button">Enquire Now</a>
+</div>
 
-    </div>
+</div>
 
-    <div class="contact-section">
-        <h2 style="color: #14213d;">Found Your Dream Car?</h2>
-        <p>Contact our team to learn more about availability, features, and purchasing options.</p>
-        <a href="contactus.html" class="button">Contact Us</a>
-    </div>
-
-    <footer>
-        <p>© 2026 DriveZone Motors</p>
-        <p>Your Journey, Our Priority!</p>
-    </footer>
+<footer>
+<p>© 2026 DriveZone Motors. All rights reserved.</p>
+<p>Your Journey, Our Priority!</p>
+</footer>
 
 </body>
 </html>
